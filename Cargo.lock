@@ -401,7 +401,7 @@ dependencies = [
  "git2",
  "git2-curl",
  "gix",
- "gix-transport 0.57.2 (registry+https://github.com/rust-lang/crates.io-index)",
+ "gix-transport",
  "glob",
  "heck",
  "hex",
@@ -1577,7 +1577,7 @@ source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#
 dependencies = [
  "gix-actor",
  "gix-attributes",
- "gix-command 0.9.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-command",
  "gix-commitgraph",
  "gix-config",
  "gix-credentials",
@@ -1585,8 +1585,8 @@ dependencies = [
  "gix-diff",
  "gix-dir",
  "gix-discover",
- "gix-error 0.2.4 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-features 0.48.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-error",
+ "gix-features",
  "gix-filter",
  "gix-fs",
  "gix-glob",
@@ -1599,7 +1599,7 @@ dependencies = [
  "gix-object",
  "gix-odb",
  "gix-pack",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
  "gix-pathspec",
  "gix-prompt",
  "gix-protocol",
@@ -1612,12 +1612,12 @@ dependencies = [
  "gix-status",
  "gix-submodule",
  "gix-tempfile",
- "gix-trace 0.1.20 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-transport 0.57.2 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-trace",
+ "gix-transport",
  "gix-traverse",
- "gix-url 0.36.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-utils 0.3.3 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-validate 0.11.2 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-url",
+ "gix-utils",
+ "gix-validate",
  "gix-worktree",
  "gix-worktree-stream",
  "nonempty",
@@ -1633,7 +1633,7 @@ source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#
 dependencies = [
  "bstr",
  "gix-date",
- "gix-error 0.2.4 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-error",
 ]
 
 [[package]]
@@ -1643,9 +1643,9 @@ source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#
 dependencies = [
  "bstr",
  "gix-glob",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-quote 0.7.2 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-trace 0.1.20 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
+ "gix-quote",
+ "gix-trace",
  "kstring",
  "smallvec",
  "thiserror 2.0.18",
@@ -1657,7 +1657,7 @@ name = "gix-bitmap"
 version = "0.3.2"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
- "gix-error 0.2.4 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-error",
 ]
 
 [[package]]
@@ -1665,20 +1665,7 @@ name = "gix-chunk"
 version = "0.7.2"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
- "gix-error 0.2.4 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
-]
-
-[[package]]
-name = "gix-command"
-version = "0.9.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "00706d4fef135ef4b01680d5218c6ee40cda8baf697b864296cbc887d19118f6"
-dependencies = [
- "bstr",
- "gix-path 0.12.1 (registry+https://github.com/rust-lang/crates.io-index)",
- "gix-quote 0.7.2 (registry+https://github.com/rust-lang/crates.io-index)",
- "gix-trace 0.1.20 (registry+https://github.com/rust-lang/crates.io-index)",
- "shell-words",
+ "gix-error",
 ]
 
 [[package]]
@@ -1687,9 +1674,9 @@ version = "0.9.1"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
  "bstr",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-quote 0.7.2 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-trace 0.1.20 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
+ "gix-quote",
+ "gix-trace",
  "shell-words",
 ]
 
@@ -1700,7 +1687,7 @@ source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#
 dependencies = [
  "bstr",
  "gix-chunk",
- "gix-error 0.2.4 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-error",
  "gix-hash",
  "memmap2",
  "nonempty",
@@ -1713,9 +1700,9 @@ source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#
 dependencies = [
  "bstr",
  "gix-config-value",
- "gix-features 0.48.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-features",
  "gix-glob",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
  "gix-ref",
  "gix-sec",
  "smallvec",
@@ -1730,7 +1717,7 @@ source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#
 dependencies = [
  "bitflags 2.13.0",
  "bstr",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
  "libc",
  "thiserror 2.0.18",
 ]
@@ -1741,14 +1728,14 @@ version = "0.38.1"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
  "bstr",
- "gix-command 0.9.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-command",
  "gix-config-value",
  "gix-date",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
  "gix-prompt",
  "gix-sec",
- "gix-trace 0.1.20 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-url 0.36.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-trace",
+ "gix-url",
  "thiserror 2.0.18",
 ]
 
@@ -1758,7 +1745,7 @@ version = "0.15.5"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
  "bstr",
- "gix-error 0.2.4 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-error",
  "itoa 1.0.18",
  "jiff",
 ]
@@ -1770,17 +1757,17 @@ source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#
 dependencies = [
  "bstr",
  "gix-attributes",
- "gix-command 0.9.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-command",
  "gix-filter",
  "gix-fs",
  "gix-hash",
  "gix-imara-diff",
  "gix-index",
  "gix-object",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
  "gix-pathspec",
  "gix-tempfile",
- "gix-trace 0.1.20 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-trace",
  "gix-traverse",
  "gix-worktree",
  "thiserror 2.0.18",
@@ -1797,10 +1784,10 @@ dependencies = [
  "gix-ignore",
  "gix-index",
  "gix-object",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
  "gix-pathspec",
- "gix-trace 0.1.20 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-utils 0.3.3 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-trace",
+ "gix-utils",
  "gix-worktree",
  "thiserror 2.0.18",
 ]
@@ -1813,7 +1800,7 @@ dependencies = [
  "bstr",
  "dunce",
  "gix-fs",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
  "gix-ref",
  "gix-sec",
  "thiserror 2.0.18",
@@ -1822,28 +1809,9 @@ dependencies = [
 [[package]]
 name = "gix-error"
 version = "0.2.4"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e57831e199be480af90dcd7e459abed8a174c09ec9a6e2cc8f7ca6c54598b06b"
-dependencies = [
- "bstr",
-]
-
-[[package]]
-name = "gix-error"
-version = "0.2.4"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
  "bstr",
-]
-
-[[package]]
-name = "gix-features"
-version = "0.48.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1849ae154d38bc403185be14fa871e38e3c93ee606875d94e207fdb9fba52dbc"
-dependencies = [
- "gix-trace 0.1.20 (registry+https://github.com/rust-lang/crates.io-index)",
- "libc",
 ]
 
 [[package]]
@@ -1854,9 +1822,9 @@ dependencies = [
  "bytes",
  "crc32fast",
  "crossbeam-channel",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-trace 0.1.20 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-utils 0.3.3 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
+ "gix-trace",
+ "gix-utils",
  "libc",
  "once_cell",
  "parking_lot",
@@ -1874,14 +1842,14 @@ dependencies = [
  "bstr",
  "encoding_rs",
  "gix-attributes",
- "gix-command 0.9.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-command",
  "gix-hash",
  "gix-object",
- "gix-packetline 0.21.5 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-quote 0.7.2 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-trace 0.1.20 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-utils 0.3.3 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-packetline",
+ "gix-path",
+ "gix-quote",
+ "gix-trace",
+ "gix-utils",
  "smallvec",
  "thiserror 2.0.18",
 ]
@@ -1893,9 +1861,9 @@ source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#
 dependencies = [
  "bstr",
  "fastrand",
- "gix-features 0.48.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-utils 0.3.3 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-features",
+ "gix-path",
+ "gix-utils",
  "thiserror 2.0.18",
 ]
 
@@ -1906,8 +1874,8 @@ source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#
 dependencies = [
  "bitflags 2.13.0",
  "bstr",
- "gix-features 0.48.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-features",
+ "gix-path",
 ]
 
 [[package]]
@@ -1916,7 +1884,7 @@ version = "0.25.1"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
  "faster-hex",
- "gix-features 0.48.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-features",
  "sha1-checked",
  "thiserror 2.0.18",
 ]
@@ -1938,8 +1906,8 @@ source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#
 dependencies = [
  "bstr",
  "gix-glob",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-trace 0.1.20 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
+ "gix-trace",
  "unicode-bom",
 ]
 
@@ -1962,14 +1930,14 @@ dependencies = [
  "filetime",
  "fnv",
  "gix-bitmap",
- "gix-features 0.48.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-features",
  "gix-fs",
  "gix-hash",
  "gix-lock",
  "gix-object",
  "gix-traverse",
- "gix-utils 0.3.3 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-validate 0.11.2 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-utils",
+ "gix-validate",
  "hashbrown 0.17.1",
  "itoa 1.0.18",
  "libc",
@@ -1985,7 +1953,7 @@ version = "23.0.1"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
  "gix-tempfile",
- "gix-utils 0.3.3 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-utils",
  "thiserror 2.0.18",
 ]
 
@@ -2010,11 +1978,11 @@ dependencies = [
  "bstr",
  "gix-actor",
  "gix-date",
- "gix-features 0.48.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-features",
  "gix-hash",
  "gix-hashtable",
- "gix-utils 0.3.3 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-validate 0.11.2 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-utils",
+ "gix-validate",
  "itoa 1.0.18",
  "smallvec",
  "thiserror 2.0.18",
@@ -2026,14 +1994,14 @@ version = "0.82.0"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
  "arc-swap",
- "gix-features 0.48.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-features",
  "gix-fs",
  "gix-hash",
  "gix-hashtable",
  "gix-object",
  "gix-pack",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-quote 0.7.2 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
+ "gix-quote",
  "memmap2",
  "parking_lot",
  "tempfile",
@@ -2047,12 +2015,12 @@ source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#
 dependencies = [
  "clru",
  "gix-chunk",
- "gix-error 0.2.4 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-features 0.48.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-error",
+ "gix-features",
  "gix-hash",
  "gix-hashtable",
  "gix-object",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
  "gix-tempfile",
  "memmap2",
  "parking_lot",
@@ -2063,35 +2031,11 @@ dependencies = [
 [[package]]
 name = "gix-packetline"
 version = "0.21.5"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b217dd0ee0c4021ecf169a4a519b1b4f80d15e3f3765f3dc466223dc0ac891d7"
-dependencies = [
- "bstr",
- "faster-hex",
- "gix-trace 0.1.20 (registry+https://github.com/rust-lang/crates.io-index)",
- "thiserror 2.0.18",
-]
-
-[[package]]
-name = "gix-packetline"
-version = "0.21.5"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
  "bstr",
  "faster-hex",
- "gix-trace 0.1.20 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "thiserror 2.0.18",
-]
-
-[[package]]
-name = "gix-path"
-version = "0.12.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "afa6ac14cd14939ea94a496ce7460daa6511c09f5b84757e9cfc6f9c8d0f93a6"
-dependencies = [
- "bstr",
- "gix-trace 0.1.20 (registry+https://github.com/rust-lang/crates.io-index)",
- "gix-validate 0.11.2 (registry+https://github.com/rust-lang/crates.io-index)",
+ "gix-trace",
  "thiserror 2.0.18",
 ]
 
@@ -2101,8 +2045,8 @@ version = "0.12.1"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
  "bstr",
- "gix-trace 0.1.20 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-validate 0.11.2 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-trace",
+ "gix-validate",
  "thiserror 2.0.18",
 ]
 
@@ -2116,7 +2060,7 @@ dependencies = [
  "gix-attributes",
  "gix-config-value",
  "gix-glob",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
  "thiserror 2.0.18",
 ]
 
@@ -2125,7 +2069,7 @@ name = "gix-prompt"
 version = "0.15.1"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
- "gix-command 0.9.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-command",
  "gix-config-value",
  "parking_lot",
  "rustix",
@@ -2140,7 +2084,7 @@ dependencies = [
  "bstr",
  "gix-credentials",
  "gix-date",
- "gix-features 0.48.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-features",
  "gix-hash",
  "gix-lock",
  "gix-negotiate",
@@ -2149,9 +2093,9 @@ dependencies = [
  "gix-refspec",
  "gix-revwalk",
  "gix-shallow",
- "gix-trace 0.1.20 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-transport 0.57.2 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-utils 0.3.3 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-trace",
+ "gix-transport",
+ "gix-utils",
  "maybe-async",
  "nonempty",
  "thiserror 2.0.18",
@@ -2160,22 +2104,11 @@ dependencies = [
 [[package]]
 name = "gix-quote"
 version = "0.7.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a6e541fc33cc2b783b7979040d445a0c86a2eca747c8faea4ca84230d06ae6ef"
-dependencies = [
- "bstr",
- "gix-error 0.2.4 (registry+https://github.com/rust-lang/crates.io-index)",
- "gix-utils 0.3.3 (registry+https://github.com/rust-lang/crates.io-index)",
-]
-
-[[package]]
-name = "gix-quote"
-version = "0.7.2"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
  "bstr",
- "gix-error 0.2.4 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-utils 0.3.3 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-error",
+ "gix-utils",
 ]
 
 [[package]]
@@ -2184,15 +2117,15 @@ version = "0.65.0"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
  "gix-actor",
- "gix-features 0.48.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-features",
  "gix-fs",
  "gix-hash",
  "gix-lock",
  "gix-object",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
  "gix-tempfile",
- "gix-utils 0.3.3 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-validate 0.11.2 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-utils",
+ "gix-validate",
  "memmap2",
  "thiserror 2.0.18",
 ]
@@ -2203,11 +2136,11 @@ version = "0.43.0"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
  "bstr",
- "gix-error 0.2.4 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-error",
  "gix-glob",
  "gix-hash",
  "gix-revision",
- "gix-validate 0.11.2 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-validate",
  "smallvec",
  "thiserror 2.0.18",
 ]
@@ -2221,12 +2154,12 @@ dependencies = [
  "bstr",
  "gix-commitgraph",
  "gix-date",
- "gix-error 0.2.4 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-error",
  "gix-hash",
  "gix-hashtable",
  "gix-object",
  "gix-revwalk",
- "gix-trace 0.1.20 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-trace",
  "nonempty",
 ]
 
@@ -2237,7 +2170,7 @@ source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#
 dependencies = [
  "gix-commitgraph",
  "gix-date",
- "gix-error 0.2.4 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-error",
  "gix-hash",
  "gix-hashtable",
  "gix-object",
@@ -2251,7 +2184,7 @@ version = "0.14.1"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
  "bitflags 2.13.0",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
  "libc",
  "windows-sys 0.61.2",
 ]
@@ -2277,13 +2210,13 @@ dependencies = [
  "filetime",
  "gix-diff",
  "gix-dir",
- "gix-features 0.48.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-features",
  "gix-filter",
  "gix-fs",
  "gix-hash",
  "gix-index",
  "gix-object",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
  "gix-pathspec",
  "gix-worktree",
  "portable-atomic",
@@ -2297,10 +2230,10 @@ source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#
 dependencies = [
  "bstr",
  "gix-config",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
  "gix-pathspec",
  "gix-refspec",
- "gix-url 0.36.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-url",
  "thiserror 2.0.18",
 ]
 
@@ -2319,29 +2252,7 @@ dependencies = [
 [[package]]
 name = "gix-trace"
 version = "0.1.20"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "44dc45eae785c0eb14173e0f152e6e224dcf4d45b6a6999a3aed22af541ad678"
-
-[[package]]
-name = "gix-trace"
-version = "0.1.20"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
-
-[[package]]
-name = "gix-transport"
-version = "0.57.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "186874f7ad1fb2f9a2f2aa9c2dabc7f9dd087bef74c1a0eee2b4a9cf0248fcb3"
-dependencies = [
- "bstr",
- "gix-command 0.9.1 (registry+https://github.com/rust-lang/crates.io-index)",
- "gix-features 0.48.1 (registry+https://github.com/rust-lang/crates.io-index)",
- "gix-packetline 0.21.5 (registry+https://github.com/rust-lang/crates.io-index)",
- "gix-quote 0.7.2 (registry+https://github.com/rust-lang/crates.io-index)",
- "gix-sec",
- "gix-url 0.36.1 (registry+https://github.com/rust-lang/crates.io-index)",
- "thiserror 2.0.18",
-]
 
 [[package]]
 name = "gix-transport"
@@ -2351,13 +2262,13 @@ dependencies = [
  "base64",
  "bstr",
  "curl",
- "gix-command 0.9.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-command",
  "gix-credentials",
- "gix-features 0.48.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-packetline 0.21.5 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-quote 0.7.2 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-features",
+ "gix-packetline",
+ "gix-quote",
  "gix-sec",
- "gix-url 0.36.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-url",
  "reqwest",
  "thiserror 2.0.18",
 ]
@@ -2381,34 +2292,12 @@ dependencies = [
 [[package]]
 name = "gix-url"
 version = "0.36.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "65bb01ec69d55e82ccb7a19e264501ead4e6aac38463a8cebfdd81e22bb67ab2"
-dependencies = [
- "bstr",
- "gix-path 0.12.1 (registry+https://github.com/rust-lang/crates.io-index)",
- "percent-encoding",
- "thiserror 2.0.18",
-]
-
-[[package]]
-name = "gix-url"
-version = "0.36.1"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
  "bstr",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
  "percent-encoding",
  "thiserror 2.0.18",
-]
-
-[[package]]
-name = "gix-utils"
-version = "0.3.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "66c50966184123caf580ffa64e28031a878597f1c7fceb8fe19566c38eb1b771"
-dependencies = [
- "fastrand",
- "unicode-normalization",
 ]
 
 [[package]]
@@ -2419,15 +2308,6 @@ dependencies = [
  "bstr",
  "fastrand",
  "unicode-normalization",
-]
-
-[[package]]
-name = "gix-validate"
-version = "0.11.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7bc6fc771c4063ba7cd2f47b91fb6076251c6a823b64b7fe7b8874b0fe4afae3"
-dependencies = [
- "bstr",
 ]
 
 [[package]]
@@ -2451,8 +2331,8 @@ dependencies = [
  "gix-ignore",
  "gix-index",
  "gix-object",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-validate 0.11.2 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
+ "gix-validate",
 ]
 
 [[package]]
@@ -2461,13 +2341,13 @@ version = "0.34.0"
 source = "git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0#8437c48e0f9dac0139b3870e9f99d1e95e96455e"
 dependencies = [
  "gix-attributes",
- "gix-error 0.2.4 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
- "gix-features 0.48.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-error",
+ "gix-features",
  "gix-filter",
  "gix-fs",
  "gix-hash",
  "gix-object",
- "gix-path 0.12.1 (git+https://github.com/qnx-ports/gitoxide?branch=qnx-gix-index-0.53.0)",
+ "gix-path",
  "gix-traverse",
  "parking_lot",
 ]
@@ -3088,8 +2968,7 @@ dependencies = [
 [[package]]
 name = "libloading"
 version = "0.9.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "754ca22de805bb5744484a5b151a9e1a8e837d5dc232c2d7d8c2e3492edc8b60"
+source = "git+https://github.com/qnx-ports/rust_libloading?branch=qnx-0.9.0#24d92e43746c9a2c8888faee3b16262e04bcfffa"
 dependencies = [
  "cfg-if",
  "windows-link",
@@ -3270,8 +3149,7 @@ dependencies = [
 [[package]]
 name = "nix"
 version = "0.31.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cf20d2fde8ff38632c426f1165ed7436270b44f199fc55284c38276f9db47c3d"
+source = "git+https://github.com/qnx-ports/nix?branch=qnx-0.31.3#5eae263195506dedf2f17e61cd74b91b3e2d66c5"
 dependencies = [
  "bitflags 2.13.0",
  "cfg-if",

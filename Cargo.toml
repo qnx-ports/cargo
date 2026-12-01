@@ -316,3 +316,18 @@ gix-hash = { git = "https:/github.com/qnx-ports/gitoxide", branch = "qnx-gix-ind
 gix-diff = { git = "https:/github.com/qnx-ports/gitoxide", branch = "qnx-gix-index-0.53.0" }
 gix-object = { git = "https:/github.com/qnx-ports/gitoxide", branch = "qnx-gix-index-0.53.0" }
 gix-status = { git = "https:/github.com/qnx-ports/gitoxide", branch = "qnx-gix-index-0.53.0" }
+gix-command = { git = "https:/github.com/qnx-ports/gitoxide", branch = "qnx-gix-index-0.53.0" }
+gix-error = { git = "https:/github.com/qnx-ports/gitoxide", branch = "qnx-gix-index-0.53.0" }
+gix-features = { git = "https:/github.com/qnx-ports/gitoxide", branch = "qnx-gix-index-0.53.0" }
+gix-packetline = { git = "https:/github.com/qnx-ports/gitoxide", branch = "qnx-gix-index-0.53.0" }
+gix-path = { git = "https:/github.com/qnx-ports/gitoxide", branch = "qnx-gix-index-0.53.0" }
+gix-quote = { git = "https:/github.com/qnx-ports/gitoxide", branch = "qnx-gix-index-0.53.0" }
+gix-trace ={ git = "https:/github.com/qnx-ports/gitoxide", branch = "qnx-gix-index-0.53.0" } 
+gix-transport ={ git = "https:/github.com/qnx-ports/gitoxide", branch = "qnx-gix-index-0.53.0" }
+gix-url = { git = "https:/github.com/qnx-ports/gitoxide", branch = "qnx-gix-index-0.53.0" }
+gix-utils = { git = "https:/github.com/qnx-ports/gitoxide", branch = "qnx-gix-index-0.53.0" }
+gix-validate = { git = "https:/github.com/qnx-ports/gitoxide", branch = "qnx-gix-index-0.53.0" }
+libloading = { git = "https://github.com/qnx-ports/rust_libloading", branch = "qnx-0.9.0" }
+nix = { git = "https://github.com/qnx-ports/nix", branch = "qnx-0.31.3" }
+
+
